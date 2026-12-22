@@ -4,6 +4,10 @@
 3. rm ---> removes files 
 
 
+<img width="1470" height="956" alt="Screenshot 2026-12-22 at 8 58 13 PM" src="https://github.com/user-attachments/assets/9a227cac-77c4-40dd-a55c-a905ce8402ce" />
+
+<img width="1470" height="956" alt="Screenshot 2026-12-22 at 9 06 36 PM" src="https://github.com/user-attachments/assets/2afb5d3b-165c-4ca8-9cb7-31c30b88da10" />
+
 ---
 
 # Linux practical: paths and file commands
