@@ -1,3 +1,4 @@
+```
 vi is an edditor which is used to update data in a file 
 nano is also an edditor 
 vim is an improved version of vi edditor 
@@ -36,3 +37,4 @@ q - quit from file
 ! - forcefully exicution 
 set nu - set numbering to the file 
 set nonu - remove number of the file 
+```
