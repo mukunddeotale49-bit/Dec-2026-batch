@@ -9,3 +9,12 @@
 2> error output 
 &> command output 
 ```
+## Types of User 
+- root
+- local
+- system
+
+
+
+
+
