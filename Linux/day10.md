@@ -3,6 +3,8 @@
 umask 
 root = 022
 local = 002 
+# only new files permission chnge 
+## for exiting file use chmod 
 
 umask umasknumber ## to set umask 
 ls -l ## to check file permisiion 
