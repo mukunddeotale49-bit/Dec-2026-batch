@@ -1,1 +1,22 @@
 ## File Permission 
+
+umask 
+root = 022
+local = 002 
+
+umask umasknumber ## to set umask 
+ls -l ## to check file permisiion 
+
+chmod permission number file/dir 
+
+r = read = 4 
+w = write = 2
+x = exicute = 1 
+
+u = owner of the file 
+g = group owner of the file 
+o = other user 
+
++ add permsiion
+- removes permission
+= at least permsiion & remove all other permsiion
