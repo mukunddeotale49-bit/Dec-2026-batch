@@ -1,5 +1,5 @@
 ## File Permission 
-
+```
 umask 
 root = 022
 local = 002 
@@ -20,3 +20,11 @@ o = other user
 + add permsiion
 - removes permission
 = at least permsiion & remove all other permsiion
+
+full permission for file 6 rw- 
+full permission for DIR 7 rwx 
+
+rwx for dir 
+rw- for file 
+
+```
